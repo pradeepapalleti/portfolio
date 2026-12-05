@@ -217,6 +217,22 @@ const projectData = {
     github: 'https://github.com/pradeepapalleti/titanic',
     live: '',
     snapshot: ''
+  },
+  'fraudnet-synth': {
+    title: 'FraudNet-Synth',
+    problem: 'Final-year major project built by a team: a federated learning system that lets multiple banks jointly train a fraud classifier without sharing raw data, using Flower/FedAvg on the ULB Credit Card dataset. It adds CTGAN- and LLM-based synthetic fraud data, filtered through a shared validation gate. Federated training matched centralized performance at about 0.80 fraud F1 and improved the smallest bank’s F1 by 0.34. Synthetic augmentation showed no reliable gain, which was reported as a finding. The system includes a React dashboard, Node/Express gateway, and FastAPI orchestrator.',
+    tech: ['Python', 'PyTorch', 'Flower', 'CTGAN', 'FastAPI', 'Node.js', 'MongoDB', 'React'],
+    github: 'https://github.com/pradeepapalleti/fraudnet-synth',
+    live: '',
+    snapshot: 'fraudnet.png'
+  },
+  'aqua-track': {
+    title: 'AquaTrack: Water Billing Application',
+    problem: 'A full-stack water usage and billing application for apartment communities. Admins manage communities, households, tariffs, CSV meter imports, and billing cycles with shared-area and bulk-purchase allocation. Residents can review usage, receive alerts, and access PDF invoices. The application also includes anomaly alerts, resident-admin support tickets, role-based access with JWT and Google sign-in, and email delivery. Built with a React dashboard and a Spring Boot REST API backed by MySQL, and containerized with Docker Compose.',
+    tech: ['React', 'Vite', 'Java 21', 'Spring Boot', 'Spring Security', 'JWT', 'MySQL', 'Flyway', 'Docker'],
+    github: 'https://github.com/pradeepapalleti/Water_Billing_Application',
+    live: 'https://water-billing-application.vercel.app',
+    snapshot: ''
   }
 };
 
